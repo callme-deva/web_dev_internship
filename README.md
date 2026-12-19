@@ -7,7 +7,7 @@ Portfolio code and weekly progress for the **Web Development Winter Internship**
 - **Week 1: Build the Page Structure** — Completed ([`week-1/`](https://github.com/callme-deva/web_dev_internship/blob/main/week-1))
 - **Week 2: Style It with CSS** — Completed ([`week-2/`](https://github.com/callme-deva/web_dev_internship/blob/main/week-2))
 - **Week 3: Add JavaScript** — Completed ([`week-3/`](https://github.com/callme-deva/web_dev_internship/blob/main/week-3))
-- **Week 4: Publish Your Website** — upcoming
+- **Week 4: Publish Your Website** — Completed ([`week-4/`](https://github.com/callme-deva/web_dev_internship/blob/main/week-4))
 
 ## Other Repositories
 
