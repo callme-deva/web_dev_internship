@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Raj | Web development portfolio </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>Dev Raj</h1>
+            <p>Bachelor of Computer Applications (BCA) Undergraduate | C++, Python &amp; Web Development</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" type="button">Dark Mode</button>
+    </header>
+    <main>
+        <!--About Section-->
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="profile photo.png" alt="Portrait photo of Dev Raj" width="150" height="150"
+                style="border: 1px solid black;">
+            <p>Hello! I am Dev Raj, a first-year Bachelor of Computer Applications (BCA) student at Dr. Harisingh Gour
+                Vishwavidyalaya (Central University), Sagar, Madhya Pradesh, and an alumnus of Sainik School Nalanda. I
+                have foundational proficiency in C++, Python, HTML5, CSS3, JavaScript, and Data Structures &amp;
+                Algorithms, with a strong focus on clean coding practices and building practical, user-focused web
+                applications.</p>
+        </section>
+        <!--Skills Section-->
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>Programming &amp; Web: C++, Python, JavaScript, HTML, CSS, SQL (Basics)</li>
+                <li>Core Concepts: Data Structures &amp; Algorithms (DSA in C++), Problem Solving, Logic Building</li>
+                <li>Tools &amp; Platforms: Git, GitHub, VS Code, Command Line</li>
+                <li>Languages: English (Fluent), Hindi (Native)</li>
+            </ul>
+        </section>
+        <!-- Projects Section with 3 Cards -->
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="projects-container">
+                <article class="project-card">
+                    <h3>C Programming Practice &amp; Logic</h3>
+                    <p>Core C programs covering control flow, functions, arrays, pointers, and problem-solving exercises
+                        from my coding practice.</p>
+                    <a href="https://github.com/callme-deva/BeeSkilled_C_Internship" target="_blank"
+                        rel="noopener noreferrer">View on GitHub</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Python Scripts &amp; Automation</h3>
+                    <p>Python programs and scripts focused on clean logic, data handling, and practical problem solving.
+                    </p>
+                    <a href="https://github.com/callme-deva/interns-python-programming" target="_blank"
+                        rel="noopener noreferrer">View on GitHub</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Algorithmic Problem Solving (C &amp; Python)</h3>
+                    <p>Structured solutions and practice modules implementing core programming concepts across C and
+                        Python.</p>
+                    <a href="https://github.com/callme-deva" target="_blank" rel="noopener noreferrer">View on
+                        GitHub</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contacts -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Location: Sagar, Madhya Pradesh | Email: y26170514@dhsgsu.edu.in</p>
+            <form novalidate>
+                <div>
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name" placeholder="Enter your Name" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" placeholder="Your Email">
+                    <span id="email-error" role="alert" style="color: #b91c1c; font-size: 0.9rem;"></span>
+                </div>
+                <br>
+                <div>
+                    <label for="message">Message:</label><br>
+                    <textarea name="message" id="message" rows="4" placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+                <br>
+                <button type="submit">Send Message</button>
+            </form>
+
+        </section>
+
+    </main>
+    <!--Footer-->
+    <footer>
+        <p>&copy;2026 Dev Raj | Sagar, Madhya Pradesh | y26170514@dhsgsu.edu.in</p>
+    </footer>
+    <button id="back-to-top" type="button" aria-label="Back to top" style="display: none;">↑ Top</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
